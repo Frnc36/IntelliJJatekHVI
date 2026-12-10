@@ -1,6 +1,6 @@
 package hu.akkszalezi;
 
-public class Varazslo extends Kaszt {
+public class Varazslo extends JatekosKarakter {
     public Varazslo(String fegyverNem, String nev) {
         super(fegyverNem, nev);
     }

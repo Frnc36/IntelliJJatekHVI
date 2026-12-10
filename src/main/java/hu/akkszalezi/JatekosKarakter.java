@@ -1,10 +1,10 @@
 package hu.akkszalezi;
 
-public abstract class Kaszt implements Karakter {
+public abstract class JatekosKarakter implements Karakter {
     private String nev;
     private String fegyverNem;
 
-    public Kaszt(String fegyverNem, String nev) {
+    public JatekosKarakter(String fegyverNem, String nev) {
         this.fegyverNem = fegyverNem;
         this.nev = nev;
     }
@@ -17,9 +17,4 @@ public abstract class Kaszt implements Karakter {
         return fegyverNem;
     }
 
-    @Override
-    public abstract void bemutatkozik();
-
-    @Override
-    public abstract void tamad();
 }
