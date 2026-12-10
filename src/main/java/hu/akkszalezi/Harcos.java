@@ -15,5 +15,10 @@ public class Harcos extends JatekosKarakter {
         System.out.println("\tFegyverem: " + getFegyverNem() + "\n");
     }
 
+    @Override
+    public boolean varazslas() {
+        return false;
+    }
+
 
 }

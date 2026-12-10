@@ -13,6 +13,11 @@ public class Ijasz extends JatekosKarakter {
 
     @Override
     public void tamad() {
-        System.out.println("\tFegyverem: " + getFegyverNem()+"\n");
+        System.out.println("\tFegyverem: " + getFegyverNem() + "\n");
+    }
+
+    @Override
+    public boolean varazslas() {
+        return false;
     }
 }

@@ -1,6 +1,6 @@
 package hu.akkszalezi;
 
-public class Sarkany implements Karakter {
+public class Sarkany implements Karakter, VarazslasraKepes {
 
     private String nev;
     private String kepesseg;
@@ -26,5 +26,10 @@ public class Sarkany implements Karakter {
     @Override
     public void tamad() {
         System.out.println("\tKépessége: " + getKepesseg());
+    }
+
+    @Override
+    public boolean varazslas() {
+        return true;
     }
 }
