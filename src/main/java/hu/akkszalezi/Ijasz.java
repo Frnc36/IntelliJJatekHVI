@@ -1,6 +1,6 @@
 package hu.akkszalezi;
 
-public class Ijasz extends Kaszt{
+public class Ijasz extends Kaszt {
 
     public Ijasz(String fegyverNem, String nev) {
         super(fegyverNem, nev);
@@ -8,11 +8,11 @@ public class Ijasz extends Kaszt{
 
     @Override
     public void bemutatkozik() {
-        System.out.println("Szia nevem "+getNev());
+        System.out.println("Szia nevem " + getNev());
     }
 
     @Override
     public void tamad() {
-        System.out.println("\tFegyver: "+ getFegyverNem()+"\n");
+        System.out.println("\tFegyverem: " + getFegyverNem());
     }
 }

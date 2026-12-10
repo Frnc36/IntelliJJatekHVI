@@ -1,6 +1,6 @@
 package hu.akkszalezi;
 
-public abstract class Kaszt implements Karakter{
+public abstract class Kaszt implements Karakter {
     private String nev;
     private String fegyverNem;
 
