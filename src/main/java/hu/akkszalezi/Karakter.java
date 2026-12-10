@@ -3,7 +3,9 @@ package hu.akkszalezi;
 public interface Karakter {
     void bemutatkozik();
 
-    void tamad();
+    void tamad(Karakter ellenseg);
 
-    boolean varazslas();
+    boolean elMeg();
+
+    void sebzodik(int mennyiseg);
 }

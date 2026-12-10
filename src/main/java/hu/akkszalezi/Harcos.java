@@ -1,8 +1,8 @@
 package hu.akkszalezi;
 
 public class Harcos extends JatekosKarakter {
-    public Harcos(String fegyverNem, String nev) {
-        super(fegyverNem, nev);
+    public Harcos(String nev, String fegyverNem, int eletPont, int sebzesPont) {
+        super(nev, fegyverNem, eletPont, sebzesPont);
     }
 
     @Override
@@ -16,8 +16,8 @@ public class Harcos extends JatekosKarakter {
     }
 
     @Override
-    public boolean varazslas() {
-        return false;
+    public void sebzodik() {
+
     }
 
 

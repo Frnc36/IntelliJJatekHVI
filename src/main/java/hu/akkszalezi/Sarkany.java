@@ -28,8 +28,4 @@ public class Sarkany implements Karakter, VarazslasraKepes {
         System.out.println("\tKépessége: " + getKepesseg());
     }
 
-    @Override
-    public boolean varazslas() {
-        return true;
-    }
 }

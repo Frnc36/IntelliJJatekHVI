@@ -3,20 +3,23 @@ package hu.akkszalezi;
 public class Main {
     public static void main(String[] args) {
         Karakter[] karakterek = new Karakter[4];
-        karakterek[0] = new Harcos("Kard", "Harcos");
-        karakterek[1] = new Varazslo("Pálca", "Varázsló");
-        karakterek[2] = new Ijasz("Íj", "Íjász");
+        karakterek[0] = new Harcos("Harcos", "Kard",100, 15);
+        karakterek[1] = new Varazslo("Varázsló", "Pálca", 60, 35);
+        karakterek[2] = new Ijasz("Íjász", "Íj", 70, 25);
         karakterek[3] = new Sarkany("Fogatlan", "Tűz");
         for (Karakter karakter : karakterek) {
             karakter.bemutatkozik();
             karakter.tamad();
             if (karakter instanceof VarazslasraKepes){
-                System.out.println("---");
-                if (karakter instanceof  JatekosKarakter){
-                    JatekosKarakter jk = (JatekosKarakter) karakter;
-                    System.out.println(((JatekosKarakter)jk).getNev() +" tud varászolni!");
+                System.out.print(" --- ");
+                if (karakter instanceof JatekosKarakter jk){
+                    System.out.print(jk.getNev());
+                }else if (karakter instanceof Sarkany){
+                    Sarkany s = (Sarkany) karakter;
+                    System.out.print(s.getNev());
 
                 }
+                System.out.print(" tud varázsolni!");
             }
         }
         /*
@@ -32,5 +35,8 @@ public class Main {
             }
         }
         */
+
+
+
     }//main
 }//class
